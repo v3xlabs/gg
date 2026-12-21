@@ -7,7 +7,7 @@ repository = "https://github.com/v3xlabs/gg"
 license = "MIT"
 
 [dependencies]
-gix = "0.87"
+gix = "0.90"
 image = {version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "ico"]}
 # "advanced" is what exposes the widget operations, which is how the launcher puts the
 # cursor in its own field the moment it opens.
